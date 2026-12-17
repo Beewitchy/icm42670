@@ -96,7 +96,7 @@ pub(crate) enum Bank0 {
     BANK_SEL           = 0x76,
 }
 
-impl const Register for Bank0 {
+const impl Register for Bank0 {
     fn addr(&self) -> u8 {
         *self as u8
     }
@@ -106,7 +106,7 @@ impl const Register for Bank0 {
 
         matches!(
             self,
-            TEMP_DATA1
+            TEMP_DATA0
             | TEMP_DATA1
             | ACCEL_DATA_X1
             | ACCEL_DATA_X0
@@ -165,7 +165,7 @@ pub(crate) enum Bank1 {
     INTF_CONFIG5         = 0x7B,
 }
 
-impl const Register for Bank1 {
+const impl Register for Bank1 {
     fn addr(&self) -> u8 {
         *self as u8
     }
@@ -191,7 +191,7 @@ pub(crate) enum Bank2 {
     ZA_ST_DATA = 0x3D,
 }
 
-impl const Register for Bank2 {
+const impl Register for Bank2 {
     fn addr(&self) -> u8 {
         *self as u8
     }
@@ -229,7 +229,7 @@ pub(crate) enum Bank4 {
     OFFSET_USER8    = 0x7F,
 }
 
-impl const Register for Bank4 {
+const impl Register for Bank4 {
     fn addr(&self) -> u8 {
         *self as u8
     }
